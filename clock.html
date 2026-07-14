@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+     <link rel="stylesheet" href="clock.css">
+    <title>Focus Flow App - Your productivity partner</title>
+  </head>
+
+  <body>
+    <section id="clock-page">
+      <h1 class="app-title">FocusFlow App</h1>
+      <p class="tagline">Your Productivity Partner :) </p>
+
+      <h2>Digital Clock</h2>
+
+      <h1 id="clock">07:40:50 PM</h1>
+
+      <button>Change Timezone</button>
+
+      <!-- <button>Stop Watch</button> -->
+
+      <hr />
+
+      <h2>Stop Watch</h2>
+
+      <h1 id="stopwatch">00:00:00</h1>
+
+      <button onclick="start()">Start</button>
+      <button onclick="stop()">Stop</button>
+      <button onclick="reset()">Reset</button>
+
+      <hr />
+
+      <h2>Countdown Timer</h2>
+
+      <h1 id="timer">00 : 00</h1>
+
+      <button onclick="startTimer()">Start</button>
+
+      <button onclick="stopTimer()">Stop</button>
+
+      <button onclick="resetTimer()">Reset</button>
+
+
+    </section>
+    <script src="clock.js"></script>
+  </body>
+</html>
