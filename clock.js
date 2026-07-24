@@ -1,10 +1,31 @@
 //clock code ------------------- 
+// const clock = document.getElementById("clock");
+
+// function updateClock() {
+
+//     const currentTime = new Date().toLocaleTimeString("en-IN", {
+//         timeZone: "Asia/Kolkata",
+//         hour: "2-digit",
+//         minute: "2-digit",
+//         second: "2-digit",
+//         hour12: true
+//     });
+
+//     clock.textContent = currentTime;
+// }
+// updateClock();
+// setInterval(updateClock, 1000);
+
 const clock = document.getElementById("clock");
+const country = document.getElementById("country");
+const button = document.getElementById("changeBtn");
+
+let timezone = "Asia/Kolkata";
 
 function updateClock() {
 
     const currentTime = new Date().toLocaleTimeString("en-IN", {
-        timeZone: "Asia/Kolkata",
+        timeZone: timezone,
         hour: "2-digit",
         minute: "2-digit",
         second: "2-digit",
@@ -13,9 +34,29 @@ function updateClock() {
 
     clock.textContent = currentTime;
 }
+
+button.addEventListener("click", function () {
+
+    if (timezone === "Asia/Kolkata") {
+        timezone = "America/New_York";
+        country.textContent = "America";
+    }
+
+    else if (timezone === "America/New_York") {
+        timezone = "Europe/London";
+        country.textContent = " London";
+    }
+
+    else {
+        timezone = "Asia/Kolkata";
+        country.textContent = "India";
+    }
+
+    updateClock();
+});
+
 updateClock();
 setInterval(updateClock, 1000);
-
 
 
 //Stopwtach code----------------------------
@@ -86,10 +127,7 @@ function startUpdate() {
     }
 }
 
-
-//countdown timer code ------------------
-
-
+//countdown timer code -------------------
 
 const countDownTimer = document.getElementById("timer");
  
@@ -102,6 +140,7 @@ function startTimer() {
     updateTimer();
     timerInterval = setInterval(updateTimer, 1000);
 }
+
 
 function updateTimer() {
 
